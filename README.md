@@ -7,7 +7,7 @@
 
 一套专为 **Linux Mint 22.x / Cinnamon 6.x (X11)** 打造的 **Catppuccin Mocha (Lavender)** 全栈桌面美化与效率组件仓库。零 `sudo` 用户级部署，模块化按需安装，自动备份，支持一键回滚。
 
-![桌面效果预览](docs/assets/preview.png)
+![桌面效果预览](docs/assets/preview.jpg)
 
 > 预览图为纯桌面视图（已对天气卡片中的城市名称做模糊处理，不含个人聊天、浏览器或账号信息）。
 
@@ -56,7 +56,7 @@ mint-catppuccin-desktop/
 ├── apps/
 │   └── web-ncm/                  # 干净嵌入的 WebNCM 源码（Vue 3 + Gateway + 可选振假名）
 └── docs/
-    ├── assets/preview.png        # 隐私安全桌面效果预览图
+    ├── assets/preview.jpg        # 桌面与 WebNCM 侧边栏完整效果预览图
     ├── INSTALLATION.md           # 环境要求、完整安装参数、首配与卸载回滚
     ├── CUSTOMIZATION.md          # 各组件深度自定义、调试与已知问题根治
     ├── PLUGINS.md                # 插件、扩展、主题、字体与上游开源清单
