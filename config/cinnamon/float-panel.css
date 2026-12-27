@@ -1,0 +1,134 @@
+/* >>> mint-catppuccin-float-panel >>> */
+/* 左侧垂直悬浮双岛面板（透明底栏 + 上 Cinnamenu / 下系统托盘胶囊） */
+.panel-left {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  font-size: 0.96em;
+}
+.panel-left #panelLeft,
+.panel-left #panelLeft.vertical,
+.panel-left #panelRight,
+.panel-left #panelRight.vertical {
+  background-color: rgba(30, 30, 46, 0.86);
+  border-radius: 12px;
+  border: 1px solid rgba(180, 190, 254, 0.22);
+  padding: 6px 0;
+  margin: 8px 3px 8px 5px;
+}
+.panel-left .applet-box {
+  border-radius: 8px;
+  padding: 5px 0;
+  margin: 1px 3px;
+  color: #cdd6f4;
+}
+.panel-left .applet-box:hover {
+  background-color: rgba(180, 190, 254, 0.16);
+}
+.panel-left .applet-box:checked,
+.panel-left .applet-box:active {
+  background-color: rgba(180, 190, 254, 0.24);
+}
+.panel-left .applet-label {
+  color: #cdd6f4;
+}
+.panel-left .applet-icon {
+  icon-size: 16px;
+}
+.panel-left .applet-cornerbar {
+  background-color: rgba(180, 190, 254, 0.28);
+  border-radius: 4px;
+  margin: 4px 8px 2px 8px;
+  height: 5px;
+}
+.panel-left .applet-cornerbar:hover {
+  background-color: rgba(180, 190, 254, 0.65);
+}
+
+/* 弹窗与右键菜单 Catppuccin Mocha 圆角风格 */
+.popup-menu-boxpointer,
+.menu-background {
+  -arrow-border-radius: 14px;
+  -arrow-background-color: rgba(30, 30, 46, 0.94);
+  -arrow-border-width: 1px;
+  -arrow-border-color: rgba(180, 190, 254, 0.24);
+  color: #cdd6f4;
+}
+.menu-background,
+.popup-menu-content {
+  border-radius: 14px;
+  color: #cdd6f4;
+}
+.popup-menu-item:active {
+  background-color: rgba(180, 190, 254, 0.18);
+  color: #cdd6f4;
+  border-radius: 8px;
+}
+
+/* Cinnamenu Catppuccin Mocha 暗色适配 */
+.menu-favorites-box,
+.cinnamenu-categories-box {
+  background-color: rgba(24, 24, 37, 0.65);
+  border-radius: 12px;
+  border: 1px solid rgba(180, 190, 254, 0.12);
+}
+.menu-search-entry {
+  background-color: rgba(49, 50, 68, 0.85);
+  border: 1px solid rgba(180, 190, 254, 0.22);
+  border-radius: 10px;
+  color: #cdd6f4;
+  caret-color: #b4befe;
+  selected-color: #1e1e2e;
+  selection-background-color: #b4befe;
+}
+.menu-search-entry:focus {
+  border-color: rgba(180, 190, 254, 0.65);
+}
+.menu-category-button-selected,
+.menu-category-button:hover,
+.menu-application-button-selected,
+.menu-application-button:hover {
+  background-color: rgba(180, 190, 254, 0.18);
+  color: #cdd6f4;
+  border-radius: 10px;
+}
+.menu-applications-outer-box {
+  border-radius: 12px;
+}
+
+/* 兼容原生 Cinnamon 6.6 开始菜单 (.appmenu-*) */
+.appmenu-background {
+  background-color: rgba(30, 30, 46, 0.94);
+  border: 1px solid rgba(180, 190, 254, 0.22);
+  border-radius: 14px;
+  color: #cdd6f4;
+}
+.appmenu-sidebar {
+  background-color: rgba(24, 24, 37, 0.75);
+  border-radius: 12px;
+}
+.appmenu-category-button-selected,
+.appmenu-category-button:hover,
+.appmenu-application-button-selected,
+.appmenu-application-button:hover,
+.appmenu-sidebar-button:hover {
+  background-color: rgba(180, 190, 254, 0.18);
+  color: #cdd6f4;
+  border-radius: 10px;
+}
+.appmenu-search-box StEntry {
+  background-color: rgba(49, 50, 68, 0.85);
+  border: 1px solid rgba(180, 190, 254, 0.22);
+  border-radius: 10px;
+  color: #cdd6f4;
+}
+.appmenu-system-button-lock:hover,
+.appmenu-system-button-logout:hover {
+  background-color: rgba(180, 190, 254, 0.22);
+  border-radius: 10px;
+}
+.appmenu-system-button-shutdown:hover {
+  background-color: rgba(243, 139, 168, 0.28);
+  border-radius: 10px;
+}
+/* <<< mint-catppuccin-float-panel <<< */

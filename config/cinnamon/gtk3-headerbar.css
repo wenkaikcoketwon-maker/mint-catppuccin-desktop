@@ -1,0 +1,30 @@
+/* >>> mint-catppuccin-theme >>> */
+headerbar,
+.titlebar:not(headerbar) {
+  background-color: #181825;
+  background-image: none;
+  border-bottom: none;
+  box-shadow: none;
+  color: #cdd6f4;
+  transition: none;
+}
+headerbar:backdrop,
+.titlebar:not(headerbar):backdrop {
+  background-color: #1e1e2e;
+  color: #9399b2;
+}
+headerbar button.titlebutton:not(.suggested-action):not(.destructive-action) {
+  min-width: 26px;
+  min-height: 26px;
+  margin: 0 2px;
+  padding: 0;
+  border-radius: 999px;
+}
+headerbar button.titlebutton:hover {
+  background-color: rgba(180, 190, 254, 0.16);
+}
+headerbar button.titlebutton.close:hover {
+  background-color: rgba(243, 139, 168, 0.26);
+  color: #f38ba8;
+}
+/* <<< mint-catppuccin-theme <<< */

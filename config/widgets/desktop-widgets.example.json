@@ -1,0 +1,20 @@
+{
+  "glass_alpha": 0.55,
+  "weather": {
+    "city": "北京",
+    "latitude": 39.9042,
+    "longitude": 116.4074,
+    "refresh_minutes": 15
+  },
+  "positions": {
+    "weather": [68, 62],
+    "monitor": [68, 260],
+    "music": [68, 512]
+  },
+  "center_clock": {
+    "enabled": true,
+    "y": 96,
+    "time_font": "Cinzel",
+    "date_font": "Noto Serif CJK SC"
+  }
+}

@@ -1,0 +1,21 @@
+# Dependencies & virtualenvs
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+apps/web-ncm/frontend/dist/
+
+# Runtime / user data (keep directory placeholder & example templates)
+apps/web-ncm/data/*
+!apps/web-ncm/data/.gitkeep
+!apps/web-ncm/data/*.example.json
+
+# Environment & secrets
+.env
+.env.local
+
+# Logs & OS metadata
+*.log
+.DS_Store
